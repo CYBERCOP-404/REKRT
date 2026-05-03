@@ -16,13 +16,23 @@ REKRT হলো একটি সহজ ও আধুনিক ইলেকট্
 
 ---
 
+## 🌐 অফিসিয়াল ওয়েবসাইট
+
+<p align="center">
+  <a href="https://rekrt.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit-Website-blue?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+---
+
 ## ⚙️ ফিচারসমূহ
 
-- 📦 প্রোডাক্ট ম্যানেজমেন্ট
-- 💰 সেলস ট্র্যাকিং
-- 📊 সহজ ও ক্লিন UI
-- ⚡ দ্রুত পারফরম্যান্স
-- 📱 মোবাইল ফ্রেন্ডলি ডিজাইন
+- 📦 প্রোডাক্ট ম্যানেজমেন্ট  
+- 💰 সেলস ট্র্যাকিং  
+- 📊 সহজ ও ক্লিন UI  
+- ⚡ দ্রুত পারফরম্যান্স  
+- 📱 মোবাইল ফ্রেন্ডলি ডিজাইন  
 
 ---
 
@@ -31,7 +41,7 @@ REKRT হলো একটি সহজ ও আধুনিক ইলেকট্
 1. উপরের Download বাটনে ক্লিক করুন  
 2. Google Drive থেকে APK ফাইল ডাউনলোড করুন  
 3. মোবাইলে ইনস্টল করুন  
-4. অ্যাপ ব্যবহার শুরু করুন
+4. অ্যাপ ব্যবহার শুরু করুন  
 
 ---
 
@@ -52,3 +62,17 @@ REKRT হলো একটি সহজ ও আধুনিক ইলেকট্
 ## 📄 লাইসেন্স
 
 এই প্রজেক্টটি ব্যক্তিগত ও শিক্ষামূলক ব্যবহারের জন্য তৈরি করা হয়েছে।
+
+<details>
+  <summary>🔐 Secret Information (Click to View)</summary>
+
+- 📧 Server Email: ashikelectronic1@gmail.com  
+- 🚀 Deploy Email: islammdnahidul4007@gmail.com  
+
+</details>
+
+---
+
+## 📄 Copyright
+
+© 2026 REK RADIANT TRADERS. All Rights Reserved.
