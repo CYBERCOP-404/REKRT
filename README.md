@@ -71,8 +71,10 @@ REKRT হলো একটি সহজ ও আধুনিক ইলেকট্
 
 </details>
 
----
+<p align="center">
 
 ## 📄 Copyright
 
 © 2026 REK RADIANT TRADERS. All Rights Reserved.
+
+</p>
